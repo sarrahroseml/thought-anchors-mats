@@ -1,0 +1,3 @@
+model,hf_id,n_examples_used,n_layers,n_heads,threshold,global_max_kurtosis,layer_of_global_max,total_receiver_heads
+Gemma-3-4B-IT,google/gemma-3-4b-it,20,34,8,4.239770412445068,5.454047203063965,5,3
+Qwen3-4B-Thinking-2507,Qwen/Qwen3-4B-Thinking-2507,20,36,32,14.620869636535645,15.100702285766602,25,12
